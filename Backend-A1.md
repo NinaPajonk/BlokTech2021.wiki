@@ -14,7 +14,8 @@ Client side = Frontend (browser)
 Server side = Backend (Node)
 Beide gebruiken dus de taal Javascript
 
-### Verschil tussen Node.js en Browser: "Het eco systeem"
+### Verschil tussen Node.js en Browser: 
+"Het eco systeem"
 
 In de browser werk je met een DOM, bij Node is dit niet het geval. 
 Node werkt met modules, waar je verschillende API's kan gebruiken.
