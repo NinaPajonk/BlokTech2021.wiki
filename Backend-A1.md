@@ -22,3 +22,6 @@ Node werkt met modules, waar je verschillende API's kan gebruiken.
 
 Een ander groot verschil is dat je met Node de omgeving controleert. Dit wil zeggen met Node weet je op welke versie van node.js de applicatie gaat uitvoeren. Bij een browser kan je niet kiezen welke browsers je gebruikers gebruiken. Dit betekend dus dat je alle moderne ES6-7-8-9 Javascript kunt schrijven die jouw node.js versie ondersteunt. 
 
+### Modules
+
+
