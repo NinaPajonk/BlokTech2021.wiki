@@ -1,17 +1,21 @@
-Welcome to the BlokTech2021 wiki!
+## Welcome to the BlokTech2021 wiki!
 
 # [Backend A1](https://github.com/NinaPajonk/BlokTech2021/wiki/Backend-A1)
 
-Beschrijving Course:
+### Beschrijving Course:
 Bij Backend neem je een kijkje achter het web. Je bouwt een week app met Node.js, communiceert met HTTP en werkt met een database (MongoDB).
 
-Goals:
+### Goals:
 - Web app bouwen met Node en NPM
 - Je begrijpt de flow van Client/Server
 - Data renderen server-side met template engine
 - Data opslaan in de database en update de data
 - Je schrijft docs en legt je code uit
 
-[Frontend 2](https://github.com/NinaPajonk/BlokTech2021/wiki/Frontend-2)
+# [Frontend 2](https://github.com/NinaPajonk/BlokTech2021/wiki/Frontend-2)
+
+### Beschrijving Course:
+
+### Goals:
 
 
