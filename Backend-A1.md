@@ -24,4 +24,5 @@ Een ander groot verschil is dat je met Node de omgeving controleert. Dit wil zeg
 
 ### Modules
 
+Modules houdt in opgesplitste Javascript files. Wanneer je Javascript bestand erg groot is, kan je dit opdelen in kleinere stukjes. Elke file (module) heeft dan zijn eigen taak. Alle modules exporteer je naar je main javascript.
 
