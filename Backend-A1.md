@@ -28,4 +28,8 @@ Modules houdt in opgesplitste Javascript files. Wanneer je Javascript bestand er
 
 ### NPM
 
+How does require work under the hood?
+What's the difference between dependencies and devDependencies?
+What are the differences between global and local dependencies?
+What tasks can you run with npm run scripts?
 
