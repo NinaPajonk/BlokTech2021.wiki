@@ -28,8 +28,18 @@ Modules houdt in opgesplitste Javascript files. Wanneer je Javascript bestand er
 
 ### NPM
 
-How does require work under the hood?
+
 What's the difference between dependencies and devDependencies?
 What are the differences between global and local dependencies?
 What tasks can you run with npm run scripts?
 
+## Week 2: query & template
+
+### Basic Routing:
+Bron: https://expressjs.com/en/starter/basic-routing.html
+
+## Week 3: http	
+
+## Week 4: database	
+
+## Week 5: Assignment 1 	
