@@ -29,9 +29,19 @@ Modules houdt in opgesplitste Javascript files. Wanneer je Javascript bestand er
 ### NPM
 
 
-What's the difference between dependencies and devDependencies?
-What are the differences between global and local dependencies?
-What tasks can you run with npm run scripts?
+### Wat is het verschil tussen dependencies en devDependencies?
+
+DevDependencies zijn alleen nodig tijdens het "developen"/ bouwen van je project. Dependencies gebruik je niet alleen tijdens het bouwen maar ook tijdens "runtime". Om iets op te slaan in je dependencies gebruik je: npm install - - save. Om iets op te slaan in je DevDependencies gebruik je: npm install - - save - dev.
+
+### What are the differences between global and local dependencies?
+
+### What tasks can you run with npm run scripts?
+Met NPM run commando kan je bepaalde instructies uit voeren die in je package.json bestand staan onder "scripts". Deze scripts hebben toegang tot lokaal geïnstalleerde pakketten binnen je project. (elke CLI die beschikbaar voor een pakket). In mijn project heb ik in mijn script gezet:
+"scripts" : {
+             "dev": "nodemon server.js"
+}
+
+Door in mijn terminal npm run dev te typen, wordt mijn applicatie opnieuw opgestart. Dit met behulp van het nademon npm pakketje. 
 
 ## Week 2: query & template
 
