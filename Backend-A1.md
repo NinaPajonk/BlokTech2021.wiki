@@ -1,10 +1,13 @@
 ## Week 0: Getting Started
 
-- Install Node
-Video met Node uitleg: 
-https://www.youtube.com/watch?v=EQWyWQhphGw
-- Mongdo DB Cloud account
-- Mongo DB Compass 
+- Install Node via https://nodejs.dev
+ 
+Node is de non browser environment om je server te schrijven (backend) of te wel serverside.
+Recommend versie geïnstalleerd ( de laatste stabiele versie)
+Blok Tech. (2020, 4 december). Node installeren - be(). YouTube. https://www.youtube.com/watch?v=EQWyWQhphGw
+
+ 
+
 
 ## Week 1: Node & Express
 ### Node
@@ -27,6 +30,8 @@ Een ander groot verschil is dat je met Node de omgeving controleert. Dit wil zeg
 Modules houdt in opgesplitste Javascript files. Wanneer je Javascript bestand erg groot is, kan je dit opdelen in kleinere stukjes. Elke file (module) heeft dan zijn eigen taak. Alle modules exporteer je naar je main javascript.
 
 ### NPM
+NPM staat voor Node Package Manager. Het is de standaard pakketbeheerder voor Javascript. NPM is volledig geschreven in Javascript. Om te kijken welke versie je van npm hebt geïnstalleerd kan je in de terminal typen: npm -v
+Met Npm init installeer je de npm en maak je het bijbehorende package.json file aan waar je scripts in kunt zetten en alle geïnstalleerde pakketjes zowel in dependencies en dvDependencies.
 
 
 ### Wat is het verschil tussen dependencies en devDependencies?
