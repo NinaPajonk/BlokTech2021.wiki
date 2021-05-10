@@ -7,6 +7,12 @@
 ### Job stories
 
 ### Requirements
+- Matching (Liken & Disliken)
+- Profielen van gebruikers ( aanpasbaar)
+- Inloggen
+- Geolocation (mensen in je buurt)
+- Chatten
+- Filteren en sorteren
 
 ### Interface
 
