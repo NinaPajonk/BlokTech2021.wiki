@@ -2,11 +2,12 @@
 
 - Install Node via https://nodejs.dev
  
-Node is de non browser environment om je server te schrijven (backend) of te wel serverside.
-Recommend versie geïnstalleerd ( de laatste stabiele versie)
-Blok Tech. (2020, 4 december). Node installeren - be(). YouTube. https://www.youtube.com/watch?v=EQWyWQhphGw
 
- 
+Node is de non browser environment om je server te schrijven (backend) of te wel serverside.
+
+Recommend versie geïnstalleerd ( de laatste stabiele versie)
+
+Blok Tech. (2020, 4 december). Node installeren - be(). YouTube. https://www.youtube.com/watch?v=EQWyWQhphGw
 
 
 ## Week 1: Node & Express
