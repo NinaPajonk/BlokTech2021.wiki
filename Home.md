@@ -2,6 +2,7 @@
 
 ## Concept: 
 
+
 ### ideas concept
 
 ### Job stories
@@ -9,7 +10,7 @@
 When....., I want to....., So I can....
 (Situation), (Motivation), (Expected Outcome)
 
-_Wanneer_ ik de applicatie voor het eerst gebruik, _wil ik_ niet te ingewikkeld een ** persoonlijk account aanmaken** , _zodat ik_ gelijk kan beginnen met het liken een matchen en de gebruikers dus een duidelijk beeld van mij al hebben. 
+_Wanneer_ ik de applicatie voor het eerst gebruik, _wil ik_ niet te ingewikkeld een **persoonlijk account aanmaken** , _zodat ik_ gelijk kan beginnen met het liken een matchen en de gebruikers dus een duidelijk beeld van mij al hebben. 
 
 _Wanneer_ ik iemand tegen kom waar ik geïnteresseerd in ben, _wil ik_ degene dit laten weten met een **like** , _zodat ik_ een gesprek kan starten. 
 
