@@ -2,7 +2,17 @@
 
 ## Concept: 
 
-## [Backend A1](https://github.com/NinaPajonk/BlokTech2021/wiki/Backend-A1)
+### ideas concept
+
+### Job stories
+
+### Requirements
+
+### Interface
+
+### Deesign & Styling 
+
+# [Backend A1](https://github.com/NinaPajonk/BlokTech2021/wiki/Backend-A1)
 
 ### Beschrijving Course:
 Bij Backend neem je een kijkje achter het web. Je bouwt een week app met Node.js, communiceert met HTTP en werkt met een database (MongoDB).
@@ -14,7 +24,7 @@ Bij Backend neem je een kijkje achter het web. Je bouwt een week app met Node.js
 - Data opslaan in de database en update de data
 - Je schrijft docs en legt je code uit
 
-## [Frontend 2](https://github.com/NinaPajonk/BlokTech2021/wiki/Frontend-2)
+# [Frontend 2](https://github.com/NinaPajonk/BlokTech2021/wiki/Frontend-2)
 
 ### Beschrijving Course:
 
