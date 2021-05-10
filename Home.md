@@ -10,7 +10,7 @@
 
 ### Interface
 
-### Deesign & Styling 
+### Design & Styling 
 
 # [Backend A1](https://github.com/NinaPajonk/BlokTech2021/wiki/Backend-A1)
 
