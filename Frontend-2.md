@@ -2,6 +2,11 @@
 
 ## Desk research Progressive Enhancement
 
+bronnen: 
+- Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+- Bell, A. (2018, 13 augustus). The power of progressive enhancement - No Divide. Medium. https://medium.com/no-divide/the-power-of-progressive-enhancement-98738766b009
+
 ## Chapter 4 - Data Structures: Objects and Arrays
 https://eloquentjavascript.net/04_data.html
 
