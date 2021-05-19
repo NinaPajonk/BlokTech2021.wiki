@@ -81,6 +81,15 @@ De objecten **localStorage** en **sessionStorage** kunnen worden gebruikt om inf
 
 Job Story
 
+When....., I want to....., So I can.... (Situation), (Motivation), (Expected Outcome)
+
+Wanneer ik de applicatie voor het eerst gebruik, wil ik niet te ingewikkeld een persoonlijk account aanmaken , zodat ik gelijk kan beginnen met het liken een matchen en de gebruikers dus een duidelijk beeld van mij al hebben.
+
+Wanneer ik iemand tegen kom waar ik geïnteresseerd in ben, wil ik degene dit laten weten met een like , zodat ik een gesprek kan starten.
+
+Wanneer ik gebruikers heb geliked. _wil ik _ deze op een later tijdstip overzichtelijk nog kunnen bekijken, zodat ik ook op een later moment een chat kan beginnen
+
+Wanneer ik een account heb gemaakt, wil ik deze zoveel mogelijk personaliseren, zodat op basis daarvan het ook mogelijk is om te filteren en sorteren.
 
 
 ## Scope
