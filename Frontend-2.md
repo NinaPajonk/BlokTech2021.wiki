@@ -10,6 +10,8 @@ bronnen:
 - Bell, A. (2018, 13 augustus). The power of progressive enhancement - No Divide. Medium. https://medium.com/no-divide/the-power-of-progressive-enhancement-98738766b009
 
 ## Chapter 4 - Data Structures: Objects and Arrays
+
+JavaScript heeft een datatype dat je kan gebruiken voor het opslaan van verschillende waarden. Dit noem je een **array** en schrijf je tussen [vierkante haken], gescheiden door komma's. 
 https://eloquentjavascript.net/04_data.html
 
 ## Chapter 13 - JavaScript and the Browser
