@@ -24,7 +24,7 @@ Nuttige array methods zijn push and pop, deze verwijderen of voegen elementen to
 
 ## Chapter 13 - JavaScript and the Browser
 
-Een netwerkprotocol beschrijft de communicatie over een netwerk. Er zijn verschillende protocollen voor het verzenden en ophalen van e-mail, delen van bestanden. Het **Hypertext Transfer Protocol (HTTP)** is een protocol voor het ophalen van informatie, zoals websites of afbeeldingen. 
+Een netwerkprotocol beschrijft de communicatie over een netwerk. Er zijn verschillende protocollen voor het verzenden en ophalen van e-mail, delen van bestanden. Het ** Hypertext Transfer Protocol (HTTP) ** is een protocol voor het ophalen van informatie, zoals websites of afbeeldingen. 
 
 **Transmission Control Protocol (TCP)** zorgt ervoor dat alle devices die verbonden zijn met het internet met elkaar communiceren via ports.
 
