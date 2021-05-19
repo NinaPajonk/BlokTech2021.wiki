@@ -30,18 +30,18 @@ Een netwerkprotocol beschrijft de communicatie over een netwerk. Er zijn verschi
 
 Het **World Wide Web** is een geheel van protocollen die het mogelijk maak websites in een browser te bezoeken. 
 
-Machines die met het Internet verbonden zijn krijgen een **IP** adres, wat een nummer is dat gebruikt kan worden om berichten naar die machine te sturen.  **HTML (Hypertext Markup Language)** is een document indeling wat bevat tekst, maar ook tags die structuur geven aan de tekst. Het document begint met <!doctype html>, dat aangeeft aan browsers dat het html tekst is. 
+Machines die met het Internet verbonden zijn krijgen een **IP** adres, wat een nummer is dat gebruikt kan worden om berichten naar die machine te sturen.  **HTML (Hypertext Markup Language)** is een document indeling wat bevat tekst, maar ook tags die structuur geven aan de tekst. Het document begint met `` <!doctype html> `` dat aangeeft aan browsers dat het html tekst is. 
 
  
 
 ## Chapter 14 - The Document Object Model
 
-Een HTML-document bestaat uit een verzameling van geneste "boxen". Namelijk tags zoals ``<body> en </body>`` etc.  Dit noem je ook wel het Document Object Model **(DOM)** . Om door de DOM heen te navigeren kan je: firstChild, LastChild, PreviousSibling en NextSibling gebruiken.
+Een HTML-document bestaat uit een verzameling van geneste "boxen". Namelijk tags zoals ``<body> en </body>`` etc.  Dit noem je ook wel het Document Object Model **(DOM)** . Om door de DOM heen te navigeren kan je: `` firstChild, LastChild, PreviousSibling en NextSibling `` gebruiken.
 
 **TREE ** De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree.  In het geval van het DOM wordt ``document.documentElement`` gezien als wortel. Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. De vorm van de documentboom kan worden gewijzigd door ouder-kind relaties te veranderen. 
 
 
-Finding Elements : getElementsByTagName, getElementsById, getElementsByClassName.
+Finding Elements : `` getElementsByTagName, getElementsById, getElementsByClassName ``
 
 # Front-end Week 2: Codeplan
 
