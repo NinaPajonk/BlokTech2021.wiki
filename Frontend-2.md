@@ -34,15 +34,14 @@ Machines die met het Internet verbonden zijn krijgen een IP adres, wat een numme
 
  
 
-
 ## Chapter 14 - The Document Object Model
-https://eloquentjavascript.net/14_dom.html
+
+Je kunt je een HTML-document voorstellen als een geneste verzameling van vakjes. Tags zoals <body> en </body>  De gegevensstructuur die de browser gebruikt om het document weer te geven, volgt de HTML structuur. HTML- Document is een set van geneste boxen. Deze weergave wordt het Document Object Model (DOM) genoemd. Om door de DOM heen te navigeren kan je: firstChild, LastChild, PreviousSibling en NextSibling gebruiken.
+TREE, De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree.  In het geval van het DOM dient document.documentElement als de wortel. Hetzelfde geldt voor het DOM. Nodes voor elementen, die HTML-tags voorstellen, bepalen de structuur van het document. Deze kunnen child-nodes hebben. Een voorbeeld van zo'n node is document.body. Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. De vorm van de documentboom kan worden gewijzigd door ouder-kind relaties te veranderen. Nodes hebben een methode remove om ze van hun huidige parent node te verwijderen. Om een child node aan een element node toe te voegen, kunnen we appendChild gebruiken, dat het aan het einde van de lijst met children plaatst, of insertBefore, dat de node die als eerste argument wordt gegeven vóór de node die als tweede argument wordt gegeven invoegt.
+
+https://eloquentjavascript.net/14_dom.html 
 
 # Front-end Week 2: Codeplan
-
-## Only html sketch of design; - visualise what user will see and what’s possible
-html + css sketch of design - short description of changes in layout
-html + css + js sketch of design - short description of extra functionalities
 
 ## Chapter 15 - Handling Events
 https://eloquentjavascript.net/15_event.html
