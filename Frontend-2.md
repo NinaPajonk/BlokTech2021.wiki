@@ -47,11 +47,9 @@ Finding Elements : `` getElementsByTagName, getElementsById, getElementsByClassN
 
 ## Chapter 15 - Handling Events
 
-Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. De vorm van de documentboom kan worden gewijzigd door ouder-kind relaties te veranderen. Nodes hebben een methode remove om ze van hun huidige parent node te verwijderen. Om een child node aan een element node toe te voegen, kunnen we appendChild gebruiken, dat het aan het einde van de lijst met children plaatst, of insertBefore, dat de node die als eerste argument wordt gegeven vóór de node die als tweede argument wordt gegeven invoegt.
+Sommige programma's werken met directe gebruikersinvoer, zoals muis- en toetsenbord-acties. Deze input komt piece by piece (real-time). Om er achter te komen of een toets dus wordt ingedrukt, moet je de huidige status lezen. En om er op te reageren moet je dus te status van de toets continu lezen. Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een programma kan dan controleren op nieuwe "events" en dan hierop reageren. Een betere oplossing is code actief op de hoogte te stellen wanneer er een gebeurtenis plaatsvindt. Dit doe je door event handlers te gebruiken, zodat deze het event gelijk detecteren en kunnen reageren. Hier voor gebruik je methode addEventListener. 
 
-Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een programma kan dan controleren op nieuwe gebeurtenissen en hierop reageren. Maar een nog betere oplossing is: code actief op de hoogte te stellen wanneer er een gebeurtenis plaatsvindt.
-
-Event handlers maken het mogelijk om gebeurtenissen op onze webpagina te detecteren en erop te reageren. De addEventListener methode wordt gebruikt om zo'n handler te registreren. Het indrukken van een toets vuurt "keydown" en "keyup" events af. Drukken op een muisknop vuurt "mousedown", "mouseup" en "click" events af. Verplaatsen van de muis vuurt "mousemove"-gebeurtenissen af. Touchscreen interactie zal resulteren in "touchstart", "touchmove", en "touchend" events.
+Het indrukken van een toets vuurt "keydown" en "keyup" events af. Drukken op een muisknop vuurt "mousedown", "mouseup" en "click" events af. Verplaatsen van de muis vuurt "mousemove"-gebeurtenissen af. Touchscreen interactie gebeurt met "touchstart", "touchmove", en "touchend" events.
 
 Voorbeelden van de events: 
 - Key events,  Wanneer een toets op het toetsenbord wordt ingedrukt, vuurt je browser een "keydown" event af. Wanneer hij wordt losgelaten, krijg je een "keyup" event.
@@ -60,21 +58,30 @@ Voorbeelden van de events:
 
 - Touch events,  Als je op je scherm tikt, krijg je "mousedown", "mouseup", en "click" events.
 
-- Scroll events, Telkens wanneer een element gescrolled wordt, wordt er een "scroll" event op afgevuurd. Dit heeft verschillende toepassingen, zoals weten waar de gebruiker op dat moment naar kijkt (om animaties buiten het scherm uit te schakelen of spionagerapporten naar je kwaadaardige hoofdkwartier te sturen) of een indicatie van de voortgang tonen (door een deel van een inhoudsopgave te markeren of een paginanummer te tonen).
+- Scroll events,  Scrollen kan worden gedetecteerd met de "scroll" event. 
 
-Scrollen kan worden gedetecteerd met de "scroll" event, en focus veranderingen kunnen worden gedetecteerd met de "focus" en "blur" events. Als het document klaar is met laden, vuurt er een "load" event op het venster.
-- Focus events, Wanneer een element focus krijgt, vuurt de browser er een "focus" event op af. Wanneer het de focus verliest, krijgt het element een "blur" event.
+- Focus events, wanneer een element focus krijgt, vuurt de browser er een "focus" event op af. Wanneer het de focus verliest, krijgt het element een "blur" event.
 
-- Load event,  Wanneer een pagina klaar is met laden, vuurt de "load" event op het venster en de body-objecten van het document. Dit wordt vaak gebruikt om initialisatie-acties te plannen die vereisen dat het hele document is opgebouwd. Onthoud dat de inhoud van <script> tags onmiddellijk wordt uitgevoerd als de tag wordt aangetroffen. Dit kan te snel zijn, bijvoorbeeld wanneer het script iets moet doen met delen van het document die na de <script> tag verschijnen.
-
+- Load event, wanneer een pagina klaar is met laden, vuurt de "load" event op de body van het document.
 
 
 ## Chapter 18 - HTTP and Forms
-https://eloquentjavascript.net/18_http.html
+
+HTTP-protocol: Een gebruiker verzendt een verzoek dat een method (meestal GET) en een path bevat waarmee een resource wordt geïdentificeerd. De server antwoordt met een statuscode en een antwoordtekst. Statuscodes die beginnen met een 2 geven aan dat de aanvraag is geslaagd. Codes die beginnen met een 4 betekenen dat er iets mis was met het verzoek. 404 is waarschijnlijk de bekendste HTTP-statuscode: het betekent dat de bron niet kon worden gevonden. Codes die beginnen met 5 betekenen dat er een fout is opgetreden op de server. 
+
+GET verzoeken kunnen alleen gebruikt worden als het gaat om informatie opvragen. Methoden zoals POST worden gebruikt bij bijvoorbeeld het aanmaken van een nieuw account. 
+
+De interface waarmee browser JavaScript HTTP-verzoeken kan doen, heet fetch. 
+
+HTML kan verschillende soorten formuliervelden weergeven, zoals tekstvelden, aankruisvakjes, meerkeuzevelden en bestandskiezers. Formuliervelden kunnen worden gemanipuleerd met JavaScript.
+
+De objecten **localStorage** en **sessionStorage** kunnen worden gebruikt om informatie op te slaan. Zodat wanneer je de pagina herlaadt de gegevens niet worden verloren. Local storage bewaart de gegevens voor altijd en session storage bewaart ze totdat de browser wordt afgesloten.
 
 # Front-end Week 3:
 
-Continue working on job story. Make sure to finish HTML & CSS. Start working on the client side JavaScript Enhancement
+Job Story
+
+
 
 ## Scope
 
