@@ -1,7 +1,7 @@
 # Welcome to the BlokTech2021 wiki!
 
 ## Concept: 
-
+![Concept](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Concept.png)
 
 
 ### Requirements
