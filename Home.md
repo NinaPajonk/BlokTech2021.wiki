@@ -14,7 +14,7 @@
 
 ### Interface
 
-![interface](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Schermafbeelding%202021-05-26%20om%2011.27.24.png)
+![interface](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Schermafbeelding.png)
 
 ### Design & Styling 
 
