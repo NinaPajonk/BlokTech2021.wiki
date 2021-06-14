@@ -12,9 +12,6 @@
 - Chatten
 - Filteren en sorteren
 
-### Interface
-
-![interface](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Schermafbeelding.png)
 
 ### Design & Styling 
 
