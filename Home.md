@@ -12,9 +12,6 @@
 - Chatten
 - Filteren en sorteren
 
-
-### Design & Styling 
-
 # [Backend A1](https://github.com/NinaPajonk/BlokTech2021/wiki/Backend-A1)
 
 ### Beschrijving Course:
