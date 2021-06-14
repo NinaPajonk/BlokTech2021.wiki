@@ -33,7 +33,10 @@ Bij Backend neem je een kijkje achter het web. Je bouwt een week app met Node.js
 # [Frontend 2](https://github.com/NinaPajonk/BlokTech2021/wiki/Frontend-2)
 
 ### Beschrijving Course:
+De code is gericht op progressive enhancement en frontend development. Stapsgewijs een interface ontwerpen met HTML, CSS & JavaScript. 
 
 ### Goals:
+- In staat om pprogressively enhanced frontend componenten te bouwen
+- Verbeteren van JavaScript
 
 
