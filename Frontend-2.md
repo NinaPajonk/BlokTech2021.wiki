@@ -38,11 +38,11 @@ Een netwerkprotocol beschrijft de communicatie over een netwerk. Er zijn verschi
 VanHakobyan. (z.d.). HTTP-Protocol-Manipulation [Afbeelding]. Github. https://github.com/VanHakobyan/HTTP-Protocol-Manipulation
 
 **Transmission Control Protocol (TCP)** zorgt ervoor dat alle devices die verbonden zijn met het internet met elkaar communiceren via ports.
+Computers kunnen met elkaar communiceren door te luisteren en te praten, ze moeten verbinding maken met dezelfde poort. De luisterende computer wordt de server genoemd en de verbonden computer wordt de client genoemd.
 
-Het **World Wide Web** is een geheel van protocollen die het mogelijk maak websites in een browser te bezoeken. 
+Het **World Wide Web** is een geheel van protocollen die het mogelijk maak websites in een browser te bezoeken. Machines die met het Internet verbonden zijn krijgen een **IP** adres, wat een nummer is dat gebruikt kan worden om berichten naar die machine te sturen.
 
-Machines die met het Internet verbonden zijn krijgen een **IP** adres, wat een nummer is dat gebruikt kan worden om berichten naar die machine te sturen.  **HTML (Hypertext Markup Language)** is een document indeling wat bevat tekst, maar ook tags die structuur geven aan de tekst. Het document begint met `` <!doctype html> `` dat aangeeft aan browsers dat het html tekst is. 
-
+**HTML (Hypertext Markup Language)** is een document indeling wat bevat tekst, maar ook tags die structuur geven aan de tekst. Het document begint met `` <!doctype html> `` dat aangeeft aan browsers dat het html tekst is. Naast de standaards html tags, kan je ook met de <script> tag, javascript toevoegen en met de <style> tag CSS toevoegen.  (Side-note in mijn project heb ik het niet op deze manier gedaan, maar een aparte stylesheet en script bestand. En deze geconnect met mijn html. ``<link rel="stylesheet" href="css/style.css"> `` ``<script src="javascript/client.js" defer></script>`` )
  
 
 ## Chapter 14 - The Document Object Model
