@@ -51,9 +51,7 @@ Een HTML-document bestaat uit een verzameling van geneste "boxen". Namelijk tags
 ![DOM](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/1200px-DOM-model.png)
 Wikipedia. (z.d.). Document Object Model [Afbeelding]. Wikipedia. https://en.wikipedia.org/wiki/Document_Object_Model
 
-**TREE** De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree.  In het geval van het DOM wordt ``document.documentElement`` gezien als wortel. Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. De vorm van de documentboom kan worden gewijzigd door ouder-kind relaties te veranderen. 
-
-
+**TREE** De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree.  In het geval van het DOM wordt ``document.documentElement`` gezien als wortel. Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. Door gebruik te maken van parent, child en siblings kun je gemakkelijk bepaalde wijzigingen aanbrengen aan elementen zoals styling of interactie met Javascript. Een andere manier is een ID's een Classes meegeven. Er wordt al een bepaalde styling meegegeven vanuit het DOM. Een voorbeeld hiervan is dat een link een standaard de blauwe kleur heeft en paars wordt wanneer de link al is bezocht. 
 Finding Elements : `` getElementsByTagName, getElementsById, getElementsByClassName ``
 
 # Front-end Week 2: Codeplan
