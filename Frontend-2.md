@@ -145,6 +145,27 @@ console.log(window.a);
 Functional Execution Context is een context die door Javascript is gemaakt. Het verwijst naar het object binnen de functie die wordt uitgevoerd.  Buiten een functie in een global executioncontext, verwijst dit naar de globale context (Window object).
 
 ```
+var a = 7;
+
+function one () {
+    return this;
+}
+
+function two () {
+    return this.a;
+}
+
+function three () {
+    return window.a;
+}
+
+console.log(one() === window);
+// => True
+console.log(two());
+// => 7
+console.log(threee());
+// => 7
+
 ```
 
 Bronnen:
