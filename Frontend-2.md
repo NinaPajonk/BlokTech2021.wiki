@@ -6,6 +6,10 @@ Progressive Enhancement houdt in dat je website/ app op elke browser werkt. Dit 
 ![Progressive Enhancement](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Progressive%20enhancement.png)
 What is progressive enhancement. (z.d.). [Illustratiee]. Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 
+In mijn eigen project, de eerste laag uit HTML. 
+2e en 3e laag de opmaak en css form validation en javascript form validation
+![Progressive Enhancement](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/html%20vs%20css.png)
+
 bronnen: 
 - Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
