@@ -107,7 +107,7 @@ Wanneer ik een account heb gemaakt, wil ik deze zoveel mogelijk personaliseren, 
 
 **Scope** in JavaScript houdt in de huidige context van code, die de toegankelijkheid van variabelen bepaalt. Je hebt **global scope** en **local scope**. Global scope houdt in dat wanneer een variabele is gedefined buiten alle functies en accolades {}. Dit kan je overal in je code gebruiken. bv: 
 ``` 
-var name = Loesje;
+const name = Loesje;
 
 function puppyName() {
 return name;
@@ -115,8 +115,14 @@ return name;
 
 console.log(puppyName());
 ```
+Hierin kan je de variabel Loesje dus overal gebruiken, omdat hij buiten de functie is gedefinieerd. In the root van het bestand staat hij nu namelijk gedefineerd. 
 
- **Local scope** Variabel gedefined binnen de functies en accolades. bv: function greeting() { const name = 'nina'; } Je hebt 2 soorten local scopes: Function Scope en Block scope. For loop, if, else = **Block scope**. En alles waar we function voor zetten = **function scope**
+ **Local scope** Variabel gedefined binnen de functies en accolades. bv: 
+```
+function greeting() 
+{ const name = 'nina'; } 
+```
+Je hebt 2 soorten local scopes: Function Scope en Block scope. For loop, if, else = **Block scope**. En alles waar we function voor zetten = **function scope**
 
 ![Scope](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Scope.png)
 The dev, S. (z.d.). Scope [Illustratie]. Steve the Dev. https://www.stevethedev.com/blog/programming/javascript-scope-primer
