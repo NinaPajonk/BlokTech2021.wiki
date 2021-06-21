@@ -15,14 +15,11 @@ De wereld zit vol met gegevens die genoteerd kunnen worden, om te werken met vee
 Om een waarden op te halen uit een Array begin je met tellen vanaf 0 en niet met 1. Voorbeeld: listOfNumbers[0]. 
 
 De elementen van een array worden opgeslagen als eigenschappen. De length is bijvoorbeeld een eigenschap van een array die laat zien hoeveel elementen een array heeft. `` array.length `` Als je weet dat de eigenschap die je wilt ophalen color heet, gebruik je `` value.color `` Er zijn enkele uitzonderingen: undefind en null, deze waardes hebben geen properties. Properties kunnen ook functies bevatten, dit noem je methods. 
-
-`` var puppies = ['Harrie','Wolf','Momo'];
-
-// puppies[0] is nu: 'Harrie'
-
-// puppies[1] is nu: 'Wolf'
-
-// puppies[2] is nu: 'Momo' ``
+Voorbeeld Array:
+`` var puppies = ['Harrie','Wolf','Momo']; ``
+`` // puppies[0] is nu: 'Harrie' ``
+``// puppies[1] is nu: 'Wolf'``
+``// puppies[2] is nu: 'Momo' ``
 
 
 Van getallen, strings en Booleans is het onmogelijk om waarden te veranderen. **Objecten** werken anders, je kan de eigenschappen wel veranderen, waardoor een objectwaarde op verschillende momenten een andere inhoud heeft. Je kan objecten vergelijken met de operator ``==`` Als beide objecten precies dezelfde waarde hebben, krijg je "true" terug.
