@@ -24,7 +24,8 @@ Voorbeeld Array:
 
 // puppies[1] is nu: 'Wolf'
 
-// puppies[2] is nu: 'Momo' ```
+// puppies[2] is nu: 'Momo'```
+
 
 
 Van getallen, strings en Booleans is het onmogelijk om waarden te veranderen. **Objecten** werken anders, je kan de eigenschappen wel veranderen, waardoor een objectwaarde op verschillende momenten een andere inhoud heeft. Je kan objecten vergelijken met de operator ``==`` Als beide objecten precies dezelfde waarde hebben, krijg je "true" terug.
