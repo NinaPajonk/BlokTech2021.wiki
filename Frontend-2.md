@@ -176,7 +176,20 @@ Bronnen:
 
 ## Closure
 
-Telkens wanneer een functie binnen een andere functie zit, maak je een sluiting/closure. Een closure geeft je toegang tot de scope van de buitenste functie, wanneer je in de binnenste functie zit. Alles wat geschreven is in het global kan overal gebruikt worden. En wat in een functie zelf is geschreven kan dus niet overal gebruikt worden maar in de functie zelf. 
+Telkens wanneer een functie binnen een andere functie zit, maak je een sluiting/closure. Een closure geeft je toegang tot de scope van de buitenste functie, wanneer je in de binnenste functie zit. Alles wat geschreven is in het global kan overal gebruikt worden. En wat in een functie zelf is geschreven kan dus niet overal gebruikt worden maar in de functie zelf. Zie voorbeeld:
+
+```
+const groet = 'Welkom op Puppy Duppy!';
+
+var start = function() {
+  const groet2 = 'Goedemiddag bij Puppy Duppy';
+  console.log(groet);
+}
+
+console.log(groet2);
+start();
+// =>  'Welkom op Puppy Duppy!' and undefined
+```
 
 Bronnen:
 - MDN. (2021, 27 april). Closures - JavaScript | MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
