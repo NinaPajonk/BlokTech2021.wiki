@@ -18,7 +18,8 @@ De elementen van een array worden opgeslagen als eigenschappen. De length is bij
 
 Voorbeeld Array:
 
-``` var puppies = ['Harrie','Wolf','Momo']; 
+``` 
+var puppies = ['Harrie','Wolf','Momo']; 
 // puppies[0] is nu: 'Harrie' 
 // puppies[1] is nu: 'Wolf'
 // puppies[2] is nu: 'Momo'
