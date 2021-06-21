@@ -80,7 +80,7 @@ Voorbeelden van de events:
  
 HTTP-protocol: Wanner een gebruiker een URL in de adresbalk invoert, doet de browser een verzoek met meestal als resultaat een html-pagina.  De browser doet dan een GET verzoek. GET: de gespecificeerde bron ophalen. GET verzoeken kunnen alleen gebruikt worden als het gaat om informatie opvragen. Methoden zoals POST worden gebruikt bij bijvoorbeeld het aanmaken van een nieuw account, dus stuurt informatie er naartoe. De server antwoordt met een statuscode en een antwoordtekst. Statuscodes die beginnen met een 2 geven aan dat de aanvraag is geslaagd. Codes die beginnen met een 4 betekenen dat er iets mis was met het verzoek. 404 is waarschijnlijk de bekendste HTTP-statuscode: het betekent dat de bron niet kon worden gevonden. Codes die beginnen met 5 betekenen dat er een fout is opgetreden op de server. 
 
-De interface waarmee browser JavaScript HTTP-verzoeken kan doen, heet fetch. 
+De interface waarmee browser JavaScript HTTP-verzoeken kan doen, heet **fetch.** Als fetch wordt aangeroepen, wordt een response-object met informatie over het respons van de server teruggestuurd.
 
 HTML kan verschillende soorten formuliervelden weergeven, zoals tekstvelden, aankruisvakjes, meerkeuzevelden en bestandskiezers. Formuliervelden kunnen worden gemanipuleerd met JavaScript.
 
