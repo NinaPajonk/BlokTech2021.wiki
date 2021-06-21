@@ -134,6 +134,14 @@ Bronnen:
 ## Context
 
 Context is de omgeving waarin de Javascript-code wordt uitgevoerd. Het verschil met scope is dat, scope is function-based en context is object-based. Je hebt 2 soorten context: Global Execution Context: Dit is de standaard context waarin de code wordt uitgevoerd wanneer het bestand in de browser wordt geladen. Alle code die niet in een functie of object zit, is globaal. Functional Execution Context is een context die door Javascript is gemaakt. Het verwijst naar het object binnen de functie die wordt uitgevoerd. 
+``` 
+const a = 15;
+console.log(this.a);
+// => 15
+console.log(window.a);
+// => 15
+
+``` 
 
 Bronnen:
 - Morr, R. (2013, 16 augustus). Understanding Scope and Context in JavaScript | Ryan Morr. Ryan Morr. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
