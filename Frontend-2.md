@@ -47,9 +47,11 @@ Het **World Wide Web** is een geheel van protocollen die het mogelijk maak websi
 
 ## Chapter 14 - The Document Object Model
 
-Een HTML-document bestaat uit een verzameling van geneste "boxen". Namelijk tags zoals ``<body> en </body>`` etc.  Dit noem je ook wel het Document Object Model **(DOM)** . Om door de DOM heen te navigeren kan je: `` firstChild, LastChild, PreviousSibling en NextSibling `` gebruiken.
+Een HTML-document bestaat uit een verzameling van geneste "boxen". Namelijk tags zoals ``<body> en </body>`` etc.  De structuur van de browser om een document weer te geven wordt het **document object model (DOM)** genoemd. . Om door de DOM heen te navigeren kan je: `` firstChild, LastChild, PreviousSibling en NextSibling `` gebruiken.
+![DOM](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/1200px-DOM-model.png)
+Wikipedia. (z.d.). Document Object Model [Afbeelding]. Wikipedia. https://en.wikipedia.org/wiki/Document_Object_Model
 
-**TREE ** De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree.  In het geval van het DOM wordt ``document.documentElement`` gezien als wortel. Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. De vorm van de documentboom kan worden gewijzigd door ouder-kind relaties te veranderen. 
+**TREE** De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree.  In het geval van het DOM wordt ``document.documentElement`` gezien als wortel. Bijna alles aan de DOM-gegevensstructuur kan worden veranderd. De vorm van de documentboom kan worden gewijzigd door ouder-kind relaties te veranderen. 
 
 
 Finding Elements : `` getElementsByTagName, getElementsById, getElementsByClassName ``
