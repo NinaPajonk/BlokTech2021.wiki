@@ -105,9 +105,21 @@ Wanneer ik een account heb gemaakt, wil ik deze zoveel mogelijk personaliseren, 
 
 ## Scope
 
-**Scope** in JavaScript houdt in de huidige context van code, die de toegankelijkheid van variabelen bepaalt. Je hebt global scope en local scopes. **Global scope** houdt in dat wanneer een variabele is gedefined buiten alle functies en accolades {}. Dit kan je overal in je code gebruiken. bv: const name = 'nina'; **Local scope** Variabel gedefined binnen de functies en accolades. bv: function greeting() { const name = 'nina'; } Je hebt 2 soorten local scopes: Function Scope en Block scope. For loop, if, else = **Block scope**. En alles waar we function voor zetten = **function scope**
+**Scope** in JavaScript houdt in de huidige context van code, die de toegankelijkheid van variabelen bepaalt. Je hebt **global scope** en **local scope**. Global scope houdt in dat wanneer een variabele is gedefined buiten alle functies en accolades {}. Dit kan je overal in je code gebruiken. bv: 
+``` 
+var name = Loesje;
+
+function puppyName() {
+return name;
+}
+
+console.log(puppyName());
+```
+
+ **Local scope** Variabel gedefined binnen de functies en accolades. bv: function greeting() { const name = 'nina'; } Je hebt 2 soorten local scopes: Function Scope en Block scope. For loop, if, else = **Block scope**. En alles waar we function voor zetten = **function scope**
 
 ![Scope](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Scope.png)
+The dev, S. (z.d.). Scope [Illustratie]. Steve the Dev. https://www.stevethedev.com/blog/programming/javascript-scope-primer
 
 Bronnen:
 - Rascia, T. (2021, 16 mei). Understanding variables, scope, and hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
