@@ -58,8 +58,8 @@ Finding Elements : `` getElementsByTagName, getElementsById, getElementsByClassN
 
 ## Chapter 15 - Handling Events
 
-Sommige programma's werken met directe gebruikersinvoer, zoals muis- en toetsenbord-acties. Deze input komt piece by piece (real-time). Om er achter te komen of een toets dus wordt ingedrukt, moet je de huidige status lezen. En om er op te reageren moet je dus te status van de toets continu lezen. Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een programma kan dan controleren op nieuwe "events" en dan hierop reageren. Een betere oplossing is code actief op de hoogte te stellen wanneer er een gebeurtenis plaatsvindt. Dit doe je door event handlers te gebruiken, zodat deze het event gelijk detecteren en kunnen reageren. Hier voor gebruik je methode addEventListener. 
-
+**Event handlers** worden gebruikt om te reageren op gebeurtenissen, ze luisteren achter de schermen naar welke gebeurtenis er op dat moment plaatsvindt. Sommige programma's werken met directe gebruikersinvoer, zoals muis- en toetsenbord-acties. Deze input komt piece by piece (real-time). Om er achter te komen of een toets dus wordt ingedrukt, moet je de huidige status lezen. En om er op te reageren moet je dus te status van de toets continu lezen. Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een programma kan dan controleren op nieuwe "events" en dan hierop reageren. Een betere oplossing is code actief op de hoogte te stellen wanneer er een gebeurtenis plaatsvindt. Dit doe je door event handlers te gebruiken, zodat deze het event gelijk detecteren en kunnen reageren. Hier voor gebruik je methode addEventListener. 
+Op dit moment zijn er twee soorten manieren om dingen op een scherm aan te wijzen: het gebruik van een muis en een touchscreen. 
 Het indrukken van een toets vuurt "keydown" en "keyup" events af. Drukken op een muisknop vuurt "mousedown", "mouseup" en "click" events af. Verplaatsen van de muis vuurt "mousemove"-gebeurtenissen af. Touchscreen interactie gebeurt met "touchstart", "touchmove", en "touchend" events.
 
 Voorbeelden van de events: 
