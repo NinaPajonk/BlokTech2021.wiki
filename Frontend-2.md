@@ -85,6 +85,7 @@ De interface waarmee browser JavaScript HTTP-verzoeken kan doen, heet fetch.
 HTML kan verschillende soorten formuliervelden weergeven, zoals tekstvelden, aankruisvakjes, meerkeuzevelden en bestandskiezers. Formuliervelden kunnen worden gemanipuleerd met JavaScript.
 
 De objecten **localStorage** en **sessionStorage** kunnen worden gebruikt om informatie op te slaan. Zodat wanneer je de pagina herlaadt de gegevens niet worden verloren. Local storage bewaart de gegevens voor altijd en session storage bewaart ze totdat de browser wordt afgesloten.
+Dit is altijd handig te gebruiken wanneer je een formulier invult en de pagina om een of andere reden opnieuw laadt, dat niet al je ingevoerde gegevens verloren zijn. 
 
 # Front-end Week 3:
 
