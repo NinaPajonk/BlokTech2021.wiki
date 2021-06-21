@@ -4,8 +4,6 @@
 
 Progressive Enhancement houdt in dat je website/ app op elke browser werkt. Dit houdt dus ook in op oudere versie van browsers. De eerste laag bestaat uit HTML (semantisch correct). Zodat de informatie/inhoud centraal staat en voor iedereen dus goed te volgen is. Daarna komt de tweede laag, die bestaat uit CSS. Zodat je de visuele weergave kan opmaken. En als laatste Javascript voor nog meer gebruiksvriendelijkheid. Door Progressive Enhancement is je website altijd goed te volgen ook als bijvoorbeeld javascript of css weg valt. Je hebt altijd een sterke basis om op terug te vallen.  Zie onderstaande afbeelding voor een visueel beeld van de 3 lagen: 
 ![Progressive Enhancement](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Progressive%20enhancement.png)
-Wanneer in mijn project css uitvalt, komt dee html er zo uit te zien. 
-![Only HTML](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/Schermafbeelding%202021-06-14%20om%2013.38.24.png)
 
 bronnen: 
 - Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
