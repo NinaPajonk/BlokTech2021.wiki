@@ -200,6 +200,18 @@ Bronnen:
 
 Hoisting is JavaScript's standaard gedrag om declaraties naar de top te verplaatsen. Javascript leest je code op volgorde, dus zorg ervoor dat je script in de juiste volgorde is geschreven. Variabelen staan bijvoorbeeld altijd bovenaan eerst gedeclareerd en daarna pas de functie. Anders roep je een functie aan, die nog niet gedeclareerd is.
 
+```
+rood();
+
+function rood() {
+  console.log('het werkt');
+}
+
+// => het werkt
+```
+
+hier zie je dus dat javascript je code omhoog plaatst omdat je het eerst aanroept ``rood();`` en dat pas definieert.  
+
 Bronnen:
 - W3schools. (z.d.). JavaScript Hoisting. Geraadpleegd op 16 mei 2021, van https://www.w3schools.com/js/js_hoisting.asp
 
