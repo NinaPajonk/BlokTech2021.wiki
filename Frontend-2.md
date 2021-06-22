@@ -7,7 +7,8 @@ Progressive Enhancement houdt in dat je website/ app op elke browser werkt. Dit 
 What is progressive enhancement. (z.d.). [Illustratiee]. Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 
 In mijn eigen project, de eerste laag uit HTML. 
-2e en 3e laag de opmaak en css form validation en javascript form validation
+2e en 3e laag de opmaak en css form validation en javascript form validation.
+Wanneer ik javascript uit zet in mijn applicatie, valt de animation van de h1 op de homepage weg en de javascript form validition. Maar mijn formulier werkt nog steeds. Wanneer je CSS uitzet valt de opmaak weg. Het formulier laat de legends nu ook zien voor extra duidelijkheid. Maar het formulier is nog steeds te gebruiken. De html werkt dus ook opzich zelf, het geeft nog steeds form validation aan door gebruik te maken van patterns en required etc.
 ![Progressive Enhancement](https://github.com/NinaPajonk/BlokTech2021/blob/master/public/images/html%20vs%20css.png)
 
 bronnen: 
