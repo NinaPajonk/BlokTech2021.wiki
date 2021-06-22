@@ -181,6 +181,7 @@ Bronnen:
 ## Closure
 
 Telkens wanneer een functie binnen een andere functie zit, maak je een sluiting/closure. Een closure geeft je toegang tot de scope van de buitenste functie, wanneer je in de binnenste functie zit. Alles wat geschreven is in het global kan overal gebruikt worden. En wat in een functie zelf is geschreven kan dus niet overal gebruikt worden maar in de functie zelf. Zie voorbeeld:
+Een closure is dus een functie die toegang heeft tot de variabele vanuit het bereik van een andere functie. Dit wordt bereikt door een functie binnen een functie te maken. Maar de buitenste functie heeft geen toegang tot het binnenste bereik. De closure dient als de poort tussen de globale context en de outer scope. Closures staan event handlers, callbacks toe om variabelen vast te leggen.
 
 ```
 const groet = 'Welkom op Puppy Duppy!';
