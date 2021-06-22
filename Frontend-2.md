@@ -202,7 +202,8 @@ Bronnen:
 
 ## Hoisting
 
-Hoisting is JavaScript's standaard gedrag om declaraties naar de top te verplaatsen. Javascript leest je code op volgorde, dus zorg ervoor dat je script in de juiste volgorde is geschreven. Variabelen staan bijvoorbeeld altijd bovenaan eerst gedeclareerd en daarna pas de functie. Anders roep je een functie aan, die nog niet gedeclareerd is.
+Hoisting is JavaScript's standaard gedrag om declaraties naar de top te verplaatsen. Javascript leest je code op volgorde, dus zorg ervoor dat je script in de juiste volgorde is geschreven. Variabelen staan bijvoorbeeld altijd bovenaan eerst gedeclareerd en daarna pas de functie. Anders roep je een functie aan, die nog niet gedeclareerd is. Dus definitie van hoisting is dat variabele en functie declaraties "fysiek" worden verplaatst naar de top. Maar het wordt niet letterlijk verplaatst. De variabele en functie verklaringen worden in het geheugen gezet in  de compileer fase. Maar in je code blijven precies waar je ze getypt hebt in de code.
+Voorbeeld Hoisting:
 
 ```
 rood();
